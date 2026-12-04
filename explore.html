@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="SAVORA — an educational culinary discovery platform.">
+  <title>Recipe Explorer | SAVORA</title>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body data-page="explore">
+  <a class="skip" href="#main">Skip to content</a>
+  <header id="header"></header>
+  <main id="main">
+<section class="page-head"><div class="wrap"><span class="eyebrow">GLOBAL RECIPE LIBRARY</span><h1>Find your next <em>favourite.</em></h1><p>Search fresh results from the public recipe database.</p></div></section>
+<section class="wrap section"><form id="search-form" class="panel search-panel">
+  <div class="search-grid"><label>Search by<select id="mode"><option value="name">Recipe name</option><option value="ingredient">Ingredient</option><option value="category">Category</option><option value="area">Cuisine</option></select></label>
+  <label id="query-label">Search term<input id="query" placeholder="e.g. pasta" maxlength="80" required value="chicken"></label>
+  <label id="choice-label" hidden>Choose an option<select id="choice"></select></label>
+  <button class="btn primary" type="submit">Search recipes</button><button class="btn secondary" id="surprise" type="button">Surprise me</button></div>
+  <div class="filter-bar"><span>Quick discovery:</span><button type="button" class="chip" data-search="Pasta">Pasta</button><button type="button" class="chip" data-search="Chicken">Chicken</button><button type="button" class="chip" data-search="Rice">Rice</button><button type="button" class="chip" data-search="Cake">Desserts</button></div>
+</form>
+<div class="section-head results-head"><div><span class="eyebrow">SEARCH RESULTS</span><h2 id="results-title">Explore recipes</h2></div><label class="sort-label">Sort results<select id="sort"><option value="default">Original order</option><option value="az">Name A–Z</option><option value="za">Name Z–A</option></select></label></div>
+<div id="explore-status" class="status" role="status"></div><div id="results" class="recipe-grid"></div>
+<button id="more" class="btn secondary top-space" hidden>Show more recipes</button>
+</section>
+</main>
+  <footer id="footer"></footer>
+  <dialog id="recipe-dialog" aria-labelledby="dialog-title"><button class="round close" id="close-dialog" aria-label="Close recipe">×</button><div id="dialog-body"><h2 id="dialog-title">Recipe details</h2></div></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

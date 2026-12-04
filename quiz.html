@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="SAVORA — an educational culinary discovery platform.">
+  <title>Culinary Quiz | SAVORA</title>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body data-page="quiz">
+  <a class="skip" href="#main">Skip to content</a>
+  <header id="header"></header>
+  <main id="main">
+<section class="page-head"><div class="wrap"><span class="eyebrow">THE CULINARY ACADEMY</span><h1>How well do you <em>know food?</em></h1><p>Explore ingredients, cooking techniques and international cuisines.</p></div></section>
+<section class="wrap section quiz-layout"><div class="panel quiz-panel">
+<div id="quiz-start"><span class="eyebrow">KNOWLEDGE CHALLENGE</span><h2>Ready to begin?</h2><p>Five randomly selected questions. Twenty seconds per question. One point per correct answer.</p><label>Choose your topic<select id="topic"><option value="All">All topics</option><option>Ingredients</option><option>World cuisine</option><option>Techniques</option></select></label><button id="start-quiz" class="btn primary top-space">Start challenge →</button></div>
+<div id="quiz-play" hidden><div class="quiz-top"><span id="question-number"></span><span id="timer" class="timer"></span><span id="live-score"></span></div><div class="track"><div id="quiz-progress"></div></div><h2 id="question" tabindex="-1"></h2><div id="answers" class="answers"></div><p id="feedback" class="status" role="status"></p><button id="next-question" class="btn primary" disabled>Next question →</button></div>
+<div id="quiz-end" hidden><span class="eyebrow">CHALLENGE COMPLETE</span><h2 id="final-score"></h2><p id="final-message"></p><button id="retry" class="btn primary">Try again</button> <a class="btn secondary" href="dashboard.html">View analytics</a></div>
+</div><aside class="panel"><span class="eyebrow">YOUR LEARNING JOURNEY</span><h3>Personal best</h3><strong class="big-number" id="quiz-best">0%</strong><p>Scores are saved locally after a completed quiz.</p><h3>Recent attempts</h3><div id="quiz-history" class="history"></div></aside></section>
+</main>
+  <footer id="footer"></footer>
+  <dialog id="recipe-dialog" aria-labelledby="dialog-title"><button class="round close" id="close-dialog" aria-label="Close recipe">×</button><div id="dialog-body"><h2 id="dialog-title">Recipe details</h2></div></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

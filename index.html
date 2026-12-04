@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="SAVORA — an educational culinary discovery platform.">
+  <title>Discover | SAVORA</title>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body data-page="home">
+  <a class="skip" href="#main">Skip to content</a>
+  <header id="header"></header>
+  <main id="main">
+<section class="hero wrap">
+  <div class="hero-copy"><span class="eyebrow">THE ART OF EVERYDAY COOKING</span>
+    <h1>Good food.<br><em>Great discoveries.</em></h1>
+    <p>Explore the world's kitchens, collect your favourite recipes and turn inspiration into your next memorable meal.</p>
+    <div class="actions"><a class="btn primary" href="explore.html">Explore recipes <span>↗</span></a><a class="btn secondary" href="quiz.html">Test your knowledge</a></div>
+    <div class="hero-note"><span class="status-dot"></span> Powered by TheMealDB · Educational edition</div>
+  </div>
+  <section class="carousel" aria-label="Featured cuisines" aria-roledescription="carousel">
+    <div id="slides"></div>
+    <div class="carousel-controls"><button id="prev" class="round" aria-label="Previous slide">←</button><div id="dots" class="dots"></div><button id="next" class="round" aria-label="Next slide">→</button><button id="pause" class="round" aria-label="Pause slideshow">Ⅱ</button></div>
+  </section>
+</section>
+<section class="wrap section"><div class="section-head"><div><span class="eyebrow">DISCOVER SOMETHING NEW</span><h2>From the world's kitchens.</h2></div><a class="link" href="explore.html">All recipes →</a></div>
+  <div id="home-status" class="status" role="status"></div><div id="featured" class="recipe-grid"></div>
+  <button id="refresh-featured" class="btn secondary top-space">Refresh featured recipes</button>
+</section>
+<section class="band"><div class="wrap section"><span class="eyebrow">THE SAVORA EXPERIENCE</span><h2>More than a recipe collection.</h2><div class="feature-grid">
+  <a class="panel feature" href="explore.html"><span class="number">01 / DISCOVER</span><h3>Explore globally</h3><p>Find recipes by name, ingredient, cuisine or category.</p><span class="link">Start exploring →</span></a>
+  <a class="panel feature" href="planner.html"><span class="number">02 / ORGANISE</span><h3>Plan your week</h3><p>Build a personal cookbook and weekly meal schedule.</p><span class="link">Open planner →</span></a>
+  <a class="panel feature" href="quiz.html"><span class="number">03 / LEARN</span><h3>Sharpen your skills</h3><p>Take a timed culinary quiz and track your best score.</p><span class="link">Take the quiz →</span></a>
+</div></div></section>
+<section class="wrap section"><div class="cta"><span class="eyebrow">MAKE EVERY MEAL COUNT</span><h2>Inspiration is just one recipe away.</h2><a href="collection.html" class="btn primary">Open my cookbook →</a></div></section>
+</main>
+  <footer id="footer"></footer>
+  <dialog id="recipe-dialog" aria-labelledby="dialog-title"><button class="round close" id="close-dialog" aria-label="Close recipe">×</button><div id="dialog-body"><h2 id="dialog-title">Recipe details</h2></div></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>

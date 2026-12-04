@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="SAVORA — an educational culinary discovery platform.">
+  <title>Dashboard | SAVORA</title>
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body data-page="dashboard">
+  <a class="skip" href="#main">Skip to content</a>
+  <header id="header"></header>
+  <main id="main">
+<section class="page-head"><div class="wrap"><span class="eyebrow">YOUR CULINARY WORKSPACE</span><h1>Good things <em>are cooking.</em></h1><p id="dashboard-date"></p></div></section>
+<section class="wrap section"><div class="metrics"><article class="panel metric"><span>Saved recipes</span><strong id="metric-saved">0</strong><small>Personal cookbook</small></article><article class="panel metric"><span>Recipes viewed</span><strong id="metric-views">0</strong><small>Unique recipe details</small></article><article class="panel metric"><span>Meals planned</span><strong id="metric-plans">0</strong><small>Weekly schedule</small></article><article class="panel metric"><span>Best quiz score</span><strong id="metric-best">0%</strong><small>Learning progress</small></article></div>
+<div class="analytics-grid top-space"><article class="panel"><span class="eyebrow">KNOWLEDGE ANALYTICS</span><h2>Quiz performance</h2><div class="score-layout"><div class="ring" id="score-ring"><strong id="average-score">0%</strong><small>Average</small></div><div><p id="attempt-summary"></p><div id="score-bars" class="bars"></div></div></div></article><article class="panel"><span class="eyebrow">YOUR TASTE PROFILE</span><h2>Saved categories</h2><div id="category-bars" class="bars"></div></article></div>
+<div class="analytics-grid top-space"><article class="panel"><h3>Recent recipes viewed</h3><div id="recent" class="history"></div></article><article class="panel"><h3>Quick actions</h3><div class="quick-links"><a href="explore.html">Explore recipes →</a><a href="planner.html">Plan meals →</a><a href="quiz.html">Take a quiz →</a><button id="export" class="btn secondary">Export my data (JSON)</button></div></article></div>
+</section>
+</main>
+  <footer id="footer"></footer>
+  <dialog id="recipe-dialog" aria-labelledby="dialog-title"><button class="round close" id="close-dialog" aria-label="Close recipe">×</button><div id="dialog-body"><h2 id="dialog-title">Recipe details</h2></div></dialog>
+  <div id="toast" role="status" aria-live="polite"></div>
+</body>
+</html>
